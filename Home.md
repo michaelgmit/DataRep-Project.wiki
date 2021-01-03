@@ -19,13 +19,13 @@ To get to this page you click the edit button on one of the albums card. The exi
 
 Instructions to set up App:
 Open Command Prompt run these commands:
-* Clone the library: git clone 'https://github.com/michaelgmit/DataRep-Project'
-* npm install
-* code .
-* npm run build
+* `Clone the library: git clone 'https://github.com/michaelgmit/DataRep-Project'`
+* `npm install`
+* `code .`
+* `npm run build`
 
 Open Integrated terminal 
-* node server.js
+* `node server.js`
 
 
 
