@@ -26,3 +26,6 @@ Open Command Prompt run these commands:
 
 Open Integrated terminal 
 * `node server.js`
+
+Open to http://localhost:4000
+
